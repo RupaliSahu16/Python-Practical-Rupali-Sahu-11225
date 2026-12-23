@@ -14,8 +14,8 @@ A collection of Python practical programs covering different concepts of Python 
 
 | Unit | Questions |
 |---|---|
-| Unit 1 | Q1.__, Q1.__ |
-| Unit 2 | Q2.__, Q2.__ |
+| Unit 1 | Q1.2, Q1.3 |
+| Unit 2 | Q2.2, Q2.3 |
 | Unit 3 | Q3.2, Q3.3 |
 | Unit 4 | Q4.1, Q4.3 |
 | Unit 5 | Q5.1, Q5.2 |
